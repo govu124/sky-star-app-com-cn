@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://govu124.github.io/sky-star-app-com-cn/sitemap.xml
